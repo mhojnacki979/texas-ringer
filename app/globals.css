@@ -530,6 +530,59 @@ a.button:hover {
   gap: 1rem;
 }
 
+/* Two-series landing — flagship Ringer (left) + Next Gen (right) */
+.series-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.series-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.series-column-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 6.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.series-column-logo {
+  height: 6rem;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.series-column-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Nested cards sit on the column surface — lift them onto the page bg */
+.series-column .series-card {
+  background: var(--bg);
+}
+
+@media (max-width: 720px) {
+  .series-columns {
+    grid-template-columns: 1fr;
+  }
+  .series-column-logo {
+    height: 4.5rem;
+  }
+}
+
 .series-card {
   position: relative;
   display: block;
