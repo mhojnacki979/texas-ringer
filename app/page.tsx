@@ -1,46 +1,86 @@
 import Link from 'next/link'
+import type { AnnualEvent } from '@/data/events'
 import { listEvents } from '@/data/events'
+import { listNextGenEvents } from '@/data/nextgen'
+import { asset } from '@/lib/asset'
+
+/** One results card. `href` differs per series so the two 2025 events never collide. */
+function EventCard({ event, href }: { event: AnnualEvent; href: string }) {
+  if (event.comingSoon) {
+    return (
+      <Link href={href} className="series-card series-card-soon">
+        <h3 className="series-card-name">{event.name}</h3>
+        <span className="series-card-soon-badge">Scores coming soon!</span>
+      </Link>
+    )
+  }
+  return (
+    <Link href={href} className="series-card">
+      <h3 className="series-card-name">{event.name}</h3>
+      <p className="series-card-format">
+        {event.venue} · {event.date}
+      </p>
+      <div className="series-card-stats">
+        <div>
+          <span className="stat-label">Divisions</span>
+          <span className="stat-value">{event.divisions.length}</span>
+        </div>
+        <div>
+          <span className="stat-label">Archers</span>
+          <span className="stat-value">{event.archers}</span>
+        </div>
+      </div>
+    </Link>
+  )
+}
+
+interface SeriesColumn {
+  label: string
+  logo: string
+  logoAlt: string
+  events: AnnualEvent[]
+  /** Route prefix for this series' event pages. */
+  hrefFor: (event: AnnualEvent) => string
+}
 
 export default function HomePage() {
-  const events = listEvents()
+  const columns: SeriesColumn[] = [
+    {
+      label: 'The Texas Ringer',
+      logo: '/brand/ringer-wordmark.png',
+      logoAlt: 'The Texas Ringer',
+      events: listEvents(),
+      hrefFor: (e) => `/events/${e.year}`,
+    },
+    {
+      label: 'The Next Gen',
+      logo: '/brand/ringer-nextgen-wordmark.png',
+      logoAlt: 'Texas Ringer: The Next Gen',
+      events: listNextGenEvents(),
+      hrefFor: (e) => `/nextgen/events/${e.year}`,
+    },
+  ]
 
   return (
     <>
-      <span className="eyebrow">The Texas Ringer</span>
+      <span className="eyebrow">Texas Archery</span>
       <h1 className="page-title">Results</h1>
       <p className="page-subtitle">
-        Brackets, champions, and qualification standings from every Texas Ringer
+        Brackets, champions, and qualification standings — the flagship Ringer and the Next Gen
       </p>
-      <div className="series-grid">
-        {events.map((e) =>
-          e.comingSoon ? (
-            <Link
-              key={e.year}
-              href={`/events/${e.year}`}
-              className="series-card series-card-soon"
-            >
-              <h2 className="series-card-name">{e.name}</h2>
-              <span className="series-card-soon-badge">Scores coming soon!</span>
-            </Link>
-          ) : (
-            <Link key={e.year} href={`/events/${e.year}`} className="series-card">
-              <h2 className="series-card-name">{e.name}</h2>
-              <p className="series-card-format">
-                {e.venue} · {e.date}
-              </p>
-              <div className="series-card-stats">
-                <div>
-                  <span className="stat-label">Divisions</span>
-                  <span className="stat-value">{e.divisions.length}</span>
-                </div>
-                <div>
-                  <span className="stat-label">Archers</span>
-                  <span className="stat-value">{e.archers}</span>
-                </div>
-              </div>
-            </Link>
-          ),
-        )}
+      <div className="series-columns">
+        {columns.map((col) => (
+          <section key={col.label} className="series-column" aria-label={col.label}>
+            <div className="series-column-head">
+              <img src={asset(col.logo)} alt={col.logoAlt} className="series-column-logo" />
+            </div>
+            <div className="series-column-cards">
+              {col.events.map((e) => (
+                <EventCard key={e.year} event={e} href={col.hrefFor(e)} />
+              ))}
+            </div>
+          </section>
+        ))}
       </div>
     </>
   )
