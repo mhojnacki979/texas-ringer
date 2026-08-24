@@ -14,6 +14,11 @@ export interface LiveTournament {
 // No event live right now. To go live, set this to { id, name } and push;
 // set back to null when the event ends.
 export const LIVE_TOURNAMENT: LiveTournament | null = {
-  id: 'cXJTNytXU0JtaXE1VkhGeE9RTWlHdz09',
-  name: 'Texas Archery League Night',
+  // 2026 Texas Ringer The Next Gen — Aug 29, 2026 at Texas Archery.
+  // Board stays empty until archers are moved to the scoring side (~Fri before
+  // the event); it then auto-populates on the 20s poll. To demo the styling
+  // against finished data, temporarily swap in the 2025 id
+  // (SllUZ3RFTjhrL01PQm9SM2lGSURiUT09).
+  id: 'd2hHaFVkWEFKNDdoSTRQNWVwQ0pxZz09',
+  name: '2026 Texas Ringer The Next Gen',
 }

@@ -1,8 +1,9 @@
 /** @type {import('next').NextConfig} */
 
-// On GitHub Pages project sites the app is served from /<repo>/. A custom
-// domain serves from root, so set BASE_PATH='' when the domain is attached.
-const basePath = process.env.BASE_PATH ?? '/texas-ringer'
+// Served from the custom domain texasringer.eyesonscore.com at root, so the
+// default basePath is ''. To build for the GitHub Pages project path instead
+// (mhojnacki979.github.io/texas-ringer/), set BASE_PATH=/texas-ringer.
+const basePath = process.env.BASE_PATH ?? ''
 
 const nextConfig = {
   // Static HTML export — no Node server needed. Output lands in ./out
