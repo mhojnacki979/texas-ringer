@@ -1696,10 +1696,43 @@ a.button:hover {
   .site-main {
     padding: 1.5rem 1rem 3rem;
   }
+  /* Keep the nav reachable on phones — it was hidden, so from the home page
+     there was no way to reach Live scoring in portrait (it only reappeared in
+     landscape, when the viewport widened past this breakpoint). Stack it under
+     the logo instead. */
+  .site-header-inner {
+    flex-direction: column;
+    gap: 0.7rem;
+    padding: 0.9rem 1rem;
+  }
   .site-nav {
-    display: none;
+    display: flex;
+    gap: 1.5rem;
   }
   .leader-numbers {
     width: 100%;
+  }
+  /* Standings must fit a phone in portrait — the 760px floor pushed the
+     Score column off-screen (only visible after scrolling right / in
+     landscape). Drop it so every column fits, tighten spacing, and let
+     long archer names wrap instead of forcing horizontal overflow. */
+  .board-table {
+    min-width: 0;
+    font-size: 0.85rem;
+  }
+  .board-table th,
+  .board-table td {
+    padding: 0.6rem 0.5rem;
+  }
+  .board-table td:nth-child(2) {
+    white-space: normal;
+  }
+  .rank-badge {
+    min-width: 1.8rem;
+    height: 1.8rem;
+    font-size: 0.95rem;
+  }
+  .score-total {
+    font-size: 1.1rem;
   }
 }
