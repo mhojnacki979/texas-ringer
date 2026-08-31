@@ -1,9 +1,1490 @@
 {
-  "year": 2026,
-  "name": "2026 Texas Ringer The Next Gen",
-  "venue": "Texas Archery",
-  "date": "Aug 29, 2026",
-  "archers": 0,
-  "divisions": [],
-  "comingSoon": true
+ "year": 2026,
+ "name": "2026 Texas Ringer The Next Gen",
+ "venue": "Texas Archery",
+ "date": "Aug 29, 2026",
+ "archers": 87,
+ "divisions": [
+  {
+   "name": "Freestyle Compound 17U Open",
+   "champion": "Nash Thompson",
+   "qualification": [
+    {
+     "rank": 1,
+     "name": "Cole Ware",
+     "avg": "6.90",
+     "score": 414
+    },
+    {
+     "rank": 2,
+     "name": "Nolan Hogan",
+     "avg": "6.62",
+     "score": 397
+    },
+    {
+     "rank": 3,
+     "name": "Remington Whitehead",
+     "avg": "6.60",
+     "score": 396
+    },
+    {
+     "rank": 4,
+     "name": "Connor Goehring",
+     "avg": "6.52",
+     "score": 391
+    },
+    {
+     "rank": 5,
+     "name": "Weldon Bowers",
+     "avg": "6.52",
+     "score": 391
+    },
+    {
+     "rank": 6,
+     "name": "Khadijah El-Abid",
+     "avg": "6.50",
+     "score": 390
+    },
+    {
+     "rank": 7,
+     "name": "Nash Thompson",
+     "avg": "6.47",
+     "score": 388
+    },
+    {
+     "rank": 8,
+     "name": "Jacob Goff",
+     "avg": "6.38",
+     "score": 383
+    },
+    {
+     "rank": 9,
+     "name": "Ryleigh Telischak",
+     "avg": "6.28",
+     "score": 377
+    },
+    {
+     "rank": 10,
+     "name": "Cody Johnson",
+     "avg": "6.22",
+     "score": 373
+    },
+    {
+     "rank": 11,
+     "name": "Tucker Fair",
+     "avg": "6.15",
+     "score": 369
+    },
+    {
+     "rank": 12,
+     "name": "Andrew Xie",
+     "avg": "6.13",
+     "score": 368
+    },
+    {
+     "rank": 13,
+     "name": "Aiden Maloy",
+     "avg": "6.10",
+     "score": 366
+    },
+    {
+     "rank": 14,
+     "name": "Korbin Pate",
+     "avg": "6.10",
+     "score": 366
+    },
+    {
+     "rank": 15,
+     "name": "Elijah Green",
+     "avg": "6.07",
+     "score": 364
+    },
+    {
+     "rank": 16,
+     "name": "Jewel Blakey",
+     "avg": "6.07",
+     "score": 364
+    },
+    {
+     "rank": 17,
+     "name": "Sydnee Myhand",
+     "avg": "5.98",
+     "score": 359
+    },
+    {
+     "rank": 18,
+     "name": "Chase Gilliland",
+     "avg": "5.78",
+     "score": 347
+    },
+    {
+     "rank": 19,
+     "name": "Josiah Herrington",
+     "avg": "5.77",
+     "score": 346
+    },
+    {
+     "rank": 20,
+     "name": "Colton Payne",
+     "avg": "5.75",
+     "score": 345
+    },
+    {
+     "rank": 21,
+     "name": "Matthan Ellis",
+     "avg": "5.57",
+     "score": 334
+    },
+    {
+     "rank": 22,
+     "name": "Mason Louthan",
+     "avg": "5.55",
+     "score": 333
+    },
+    {
+     "rank": 23,
+     "name": "Emiliana Nardi",
+     "avg": "5.38",
+     "score": 323
+    },
+    {
+     "rank": 24,
+     "name": "Nora Segura",
+     "avg": "5.32",
+     "score": 319
+    }
+   ],
+   "bracket": {
+    "rounds": [
+     {
+      "name": "Quarter Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Cole Ware",
+         "seed": 1,
+         "score": 98,
+         "winner": true
+        },
+        "b": {
+         "name": "Jacob Goff",
+         "seed": 8,
+         "score": 88,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Weldon Bowers",
+         "seed": 5,
+         "score": 95,
+         "winner": false
+        },
+        "b": {
+         "name": "Connor Goehring",
+         "seed": 4,
+         "score": 99,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Remington Whitehead",
+         "seed": 3,
+         "score": 93,
+         "winner": true
+        },
+        "b": {
+         "name": "Khadijah El-Abid",
+         "seed": 6,
+         "score": 91,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Nash Thompson",
+         "seed": 7,
+         "score": 94,
+         "winner": true
+        },
+        "b": {
+         "name": "Nolan Hogan",
+         "seed": 2,
+         "score": 92,
+         "winner": false
+        }
+       }
+      ]
+     },
+     {
+      "name": "Semi Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Cole Ware",
+         "seed": 1,
+         "score": 102,
+         "winner": true
+        },
+        "b": {
+         "name": "Connor Goehring",
+         "seed": 4,
+         "score": 95,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Remington Whitehead",
+         "seed": 3,
+         "score": 100,
+         "winner": false
+        },
+        "b": {
+         "name": "Nash Thompson",
+         "seed": 7,
+         "score": 103,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Cole Ware",
+         "seed": 1,
+         "score": 103,
+         "winner": false
+        },
+        "b": {
+         "name": "Nash Thompson",
+         "seed": 7,
+         "score": 105,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Connor Goehring",
+         "seed": 4,
+         "score": 94,
+         "winner": false
+        },
+        "b": {
+         "name": "Remington Whitehead",
+         "seed": 3,
+         "score": 98,
+         "winner": true
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Freestyle Compound 13U Open",
+   "champion": "Everett Pawlik",
+   "qualification": [
+    {
+     "rank": 1,
+     "name": "ZANE McSORLEY",
+     "avg": "6.33",
+     "score": 380
+    },
+    {
+     "rank": 2,
+     "name": "Everett Pawlik",
+     "avg": "6.12",
+     "score": 367
+    },
+    {
+     "rank": 3,
+     "name": "Branson Massey",
+     "avg": "5.88",
+     "score": 353
+    },
+    {
+     "rank": 4,
+     "name": "Darci Burden",
+     "avg": "5.73",
+     "score": 344
+    },
+    {
+     "rank": 5,
+     "name": "Grace Coffey",
+     "avg": "5.62",
+     "score": 337
+    },
+    {
+     "rank": 6,
+     "name": "Riley Berger",
+     "avg": "5.37",
+     "score": 322
+    },
+    {
+     "rank": 7,
+     "name": "Kendall Garner",
+     "avg": "4.97",
+     "score": 298
+    },
+    {
+     "rank": 8,
+     "name": "Brielle Brzozowski",
+     "avg": "4.62",
+     "score": 277
+    },
+    {
+     "rank": 9,
+     "name": "Augustus Foster",
+     "avg": "4.22",
+     "score": 253
+    },
+    {
+     "rank": 10,
+     "name": "Evelyn Hyden",
+     "avg": "4.05",
+     "score": 243
+    }
+   ],
+   "bracket": {
+    "rounds": [
+     {
+      "name": "Quarter Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "ZANE McSORLEY",
+         "seed": 1,
+         "score": 91,
+         "winner": true
+        },
+        "b": {
+         "name": "Brielle Brzozowski",
+         "seed": 8,
+         "score": 73,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Grace Coffey",
+         "seed": 5,
+         "score": 84,
+         "winner": false
+        },
+        "b": {
+         "name": "Darci Burden",
+         "seed": 4,
+         "score": 85,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Branson Massey",
+         "seed": 3,
+         "score": 91,
+         "winner": true
+        },
+        "b": {
+         "name": "Riley Berger",
+         "seed": 6,
+         "score": 78,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Kendall Garner",
+         "seed": 7,
+         "score": 72,
+         "winner": false
+        },
+        "b": {
+         "name": "Everett Pawlik",
+         "seed": 2,
+         "score": 94,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Semi Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "ZANE McSORLEY",
+         "seed": 1,
+         "score": 100,
+         "winner": true
+        },
+        "b": {
+         "name": "Darci Burden",
+         "seed": 4,
+         "score": 89,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Branson Massey",
+         "seed": 3,
+         "score": 90,
+         "winner": false
+        },
+        "b": {
+         "name": "Everett Pawlik",
+         "seed": 2,
+         "score": 90,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "ZANE McSORLEY",
+         "seed": 1,
+         "score": 94,
+         "winner": false
+        },
+        "b": {
+         "name": "Everett Pawlik",
+         "seed": 2,
+         "score": 95,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Darci Burden",
+         "seed": 4,
+         "score": 90,
+         "winner": true
+        },
+        "b": {
+         "name": "Branson Massey",
+         "seed": 3,
+         "score": 86,
+         "winner": false
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bowhunter 13U Open",
+   "champion": "Stockton DeRouen",
+   "qualification": [
+    {
+     "rank": 1,
+     "name": "Joshua Judice",
+     "avg": "5.92",
+     "score": 355
+    },
+    {
+     "rank": 2,
+     "name": "Teal Mazzola",
+     "avg": "5.63",
+     "score": 338
+    },
+    {
+     "rank": 3,
+     "name": "Stockton DeRouen",
+     "avg": "5.57",
+     "score": 334
+    },
+    {
+     "rank": 4,
+     "name": "Connor Chang",
+     "avg": "5.55",
+     "score": 333
+    },
+    {
+     "rank": 5,
+     "name": "Jackson Mann",
+     "avg": "5.53",
+     "score": 332
+    },
+    {
+     "rank": 6,
+     "name": "Brayden Castille",
+     "avg": "5.37",
+     "score": 322
+    },
+    {
+     "rank": 7,
+     "name": "Jackson Just",
+     "avg": "4.98",
+     "score": 299
+    },
+    {
+     "rank": 8,
+     "name": "Sarah Michel",
+     "avg": "4.97",
+     "score": 298
+    },
+    {
+     "rank": 9,
+     "name": "omar El-Abid",
+     "avg": "4.90",
+     "score": 294
+    },
+    {
+     "rank": 10,
+     "name": "Eli Adams",
+     "avg": "4.37",
+     "score": 262
+    },
+    {
+     "rank": 11,
+     "name": "John Parrott",
+     "avg": "4.37",
+     "score": 262
+    },
+    {
+     "rank": 12,
+     "name": "Ryker Reeves",
+     "avg": "4.32",
+     "score": 259
+    },
+    {
+     "rank": 13,
+     "name": "Parker Henry",
+     "avg": "3.45",
+     "score": 207
+    }
+   ],
+   "bracket": {
+    "rounds": [
+     {
+      "name": "Quarter Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Joshua Judice",
+         "seed": 1,
+         "score": 92,
+         "winner": true
+        },
+        "b": {
+         "name": "Sarah Michel",
+         "seed": 8,
+         "score": 63,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Jackson Mann",
+         "seed": 5,
+         "score": 85,
+         "winner": true
+        },
+        "b": {
+         "name": "Connor Chang",
+         "seed": 4,
+         "score": 72,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Stockton DeRouen",
+         "seed": 3,
+         "score": 87,
+         "winner": true
+        },
+        "b": {
+         "name": "Brayden Castille",
+         "seed": 6,
+         "score": 72,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Jackson Just",
+         "seed": 7,
+         "score": 80,
+         "winner": false
+        },
+        "b": {
+         "name": "Teal Mazzola",
+         "seed": 2,
+         "score": 82,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Semi Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Joshua Judice",
+         "seed": 1,
+         "score": 85,
+         "winner": true
+        },
+        "b": {
+         "name": "Jackson Mann",
+         "seed": 5,
+         "score": 76,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Stockton DeRouen",
+         "seed": 3,
+         "score": 91,
+         "winner": true
+        },
+        "b": {
+         "name": "Teal Mazzola",
+         "seed": 2,
+         "score": 85,
+         "winner": false
+        }
+       }
+      ]
+     },
+     {
+      "name": "Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Joshua Judice",
+         "seed": 1,
+         "score": 86,
+         "winner": false
+        },
+        "b": {
+         "name": "Stockton DeRouen",
+         "seed": 3,
+         "score": 88,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Jackson Mann",
+         "seed": 5,
+         "score": 73,
+         "winner": true
+        },
+        "b": {
+         "name": "Teal Mazzola",
+         "seed": 2,
+         "score": 72,
+         "winner": false
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bowhunter 17U Open",
+   "champion": "Hasan El-Abid",
+   "qualification": [
+    {
+     "rank": 1,
+     "name": "Hasan El-Abid",
+     "avg": "6.58",
+     "score": 395
+    },
+    {
+     "rank": 2,
+     "name": "Joel Bonner",
+     "avg": "6.38",
+     "score": 383
+    },
+    {
+     "rank": 3,
+     "name": "Hagen Sleeper",
+     "avg": "6.30",
+     "score": 378
+    },
+    {
+     "rank": 4,
+     "name": "Ava Hatchell",
+     "avg": "5.90",
+     "score": 354
+    },
+    {
+     "rank": 5,
+     "name": "Ava Lowe",
+     "avg": "5.70",
+     "score": 342
+    },
+    {
+     "rank": 6,
+     "name": "Peyton Schubert",
+     "avg": "5.48",
+     "score": 329
+    },
+    {
+     "rank": 7,
+     "name": "Tucker Chiles",
+     "avg": "5.37",
+     "score": 322
+    },
+    {
+     "rank": 8,
+     "name": "Griffin Retano",
+     "avg": "5.27",
+     "score": 316
+    },
+    {
+     "rank": 9,
+     "name": "Conner Garcia",
+     "avg": "5.27",
+     "score": 316
+    },
+    {
+     "rank": 10,
+     "name": "Katie Poindexter",
+     "avg": "5.20",
+     "score": 312
+    },
+    {
+     "rank": 11,
+     "name": "Elsie Dietz",
+     "avg": "5.08",
+     "score": 305
+    },
+    {
+     "rank": 12,
+     "name": "Jancsi West",
+     "avg": "4.70",
+     "score": 282
+    },
+    {
+     "rank": 13,
+     "name": "Macie Huchingson",
+     "avg": "3.32",
+     "score": 199
+    }
+   ],
+   "bracket": {
+    "rounds": [
+     {
+      "name": "Quarter Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Hasan El-Abid",
+         "seed": 1,
+         "score": 95,
+         "winner": true
+        },
+        "b": {
+         "name": "Griffin Retano",
+         "seed": 8,
+         "score": 87,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Ava Lowe",
+         "seed": 5,
+         "score": 86,
+         "winner": true
+        },
+        "b": {
+         "name": "Ava Hatchell",
+         "seed": 4,
+         "score": 86,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Hagen Sleeper",
+         "seed": 3,
+         "score": 97,
+         "winner": true
+        },
+        "b": {
+         "name": "Peyton Schubert",
+         "seed": 6,
+         "score": 75,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Tucker Chiles",
+         "seed": 7,
+         "score": 81,
+         "winner": false
+        },
+        "b": {
+         "name": "Joel Bonner",
+         "seed": 2,
+         "score": 95,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Semi Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Hasan El-Abid",
+         "seed": 1,
+         "score": 95,
+         "winner": true
+        },
+        "b": {
+         "name": "Ava Lowe",
+         "seed": 5,
+         "score": 90,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Hagen Sleeper",
+         "seed": 3,
+         "score": 94,
+         "winner": false
+        },
+        "b": {
+         "name": "Joel Bonner",
+         "seed": 2,
+         "score": 98,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Hasan El-Abid",
+         "seed": 1,
+         "score": 99,
+         "winner": true
+        },
+        "b": {
+         "name": "Joel Bonner",
+         "seed": 2,
+         "score": 87,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Ava Lowe",
+         "seed": 5,
+         "score": 86,
+         "winner": false
+        },
+        "b": {
+         "name": "Hagen Sleeper",
+         "seed": 3,
+         "score": 91,
+         "winner": true
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Barebow 17U Open",
+   "champion": "Isabel Sladaritz",
+   "qualification": [
+    {
+     "rank": 1,
+     "name": "Nathan Schoeneberg",
+     "avg": "4.73",
+     "score": 284
+    },
+    {
+     "rank": 2,
+     "name": "Dean Rosas",
+     "avg": "4.37",
+     "score": 262
+    },
+    {
+     "rank": 3,
+     "name": "Isabel Sladaritz",
+     "avg": "4.23",
+     "score": 254
+    },
+    {
+     "rank": 4,
+     "name": "Talley Baker",
+     "avg": "4.20",
+     "score": 252
+    },
+    {
+     "rank": 5,
+     "name": "Austin Smith",
+     "avg": "4.17",
+     "score": 250
+    },
+    {
+     "rank": 6,
+     "name": "Zack Sulais",
+     "avg": "3.98",
+     "score": 239
+    },
+    {
+     "rank": 7,
+     "name": "Carter Pearson",
+     "avg": "3.83",
+     "score": 230
+    },
+    {
+     "rank": 8,
+     "name": "Jacob Craig",
+     "avg": "3.80",
+     "score": 228
+    },
+    {
+     "rank": 9,
+     "name": "Riley Childress",
+     "avg": "3.35",
+     "score": 201
+    },
+    {
+     "rank": 10,
+     "name": "Sophia vonStultz",
+     "avg": "2.60",
+     "score": 156
+    }
+   ],
+   "bracket": {
+    "rounds": [
+     {
+      "name": "Quarter Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Nathan Schoeneberg",
+         "seed": 1,
+         "score": 73,
+         "winner": true
+        },
+        "b": {
+         "name": "Jacob Craig",
+         "seed": 8,
+         "score": 57,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Austin Smith",
+         "seed": 5,
+         "score": 62,
+         "winner": true
+        },
+        "b": {
+         "name": "Talley Baker",
+         "seed": 4,
+         "score": 56,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Isabel Sladaritz",
+         "seed": 3,
+         "score": 65,
+         "winner": true
+        },
+        "b": {
+         "name": "Zack Sulais",
+         "seed": 6,
+         "score": 55,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Carter Pearson",
+         "seed": 7,
+         "score": 59,
+         "winner": true
+        },
+        "b": {
+         "name": "Dean Rosas",
+         "seed": 2,
+         "score": 57,
+         "winner": false
+        }
+       }
+      ]
+     },
+     {
+      "name": "Semi Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Nathan Schoeneberg",
+         "seed": 1,
+         "score": 72,
+         "winner": true
+        },
+        "b": {
+         "name": "Austin Smith",
+         "seed": 5,
+         "score": 69,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Isabel Sladaritz",
+         "seed": 3,
+         "score": 64,
+         "winner": true
+        },
+        "b": {
+         "name": "Carter Pearson",
+         "seed": 7,
+         "score": 61,
+         "winner": false
+        }
+       }
+      ]
+     },
+     {
+      "name": "Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Nathan Schoeneberg",
+         "seed": 1,
+         "score": 69,
+         "winner": false
+        },
+        "b": {
+         "name": "Isabel Sladaritz",
+         "seed": 3,
+         "score": 71,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Austin Smith",
+         "seed": 5,
+         "score": 54,
+         "winner": false
+        },
+        "b": {
+         "name": "Carter Pearson",
+         "seed": 7,
+         "score": 57,
+         "winner": true
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Barebow 13U Open",
+   "champion": "Carter Dietz",
+   "qualification": [
+    {
+     "rank": 1,
+     "name": "Andrew Meglasson",
+     "avg": "4.37",
+     "score": 262
+    },
+    {
+     "rank": 2,
+     "name": "Carter Dietz",
+     "avg": "4.13",
+     "score": 248
+    },
+    {
+     "rank": 3,
+     "name": "Laura Schoeneberg",
+     "avg": "3.90",
+     "score": 234
+    },
+    {
+     "rank": 4,
+     "name": "Charles Wong",
+     "avg": "3.08",
+     "score": 185
+    },
+    {
+     "rank": 5,
+     "name": "Landry Blakey",
+     "avg": "2.70",
+     "score": 162
+    },
+    {
+     "rank": 6,
+     "name": "Josiah Schoeneberg",
+     "avg": "2.22",
+     "score": 133
+    },
+    {
+     "rank": 7,
+     "name": "Marcus Caves",
+     "avg": "1.78",
+     "score": 107
+    }
+   ],
+   "bracket": {
+    "rounds": [
+     {
+      "name": "Quarter Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Andrew Meglasson",
+         "seed": 1,
+         "score": 0,
+         "winner": true
+        },
+        "b": {
+         "name": "BYE",
+         "seed": 0,
+         "score": 0,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Landry Blakey",
+         "seed": 5,
+         "score": 42,
+         "winner": true
+        },
+        "b": {
+         "name": "Charles Wong",
+         "seed": 4,
+         "score": 36,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Laura Schoeneberg",
+         "seed": 3,
+         "score": 60,
+         "winner": true
+        },
+        "b": {
+         "name": "Josiah Schoeneberg",
+         "seed": 6,
+         "score": 16,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Marcus Caves",
+         "seed": 7,
+         "score": 1,
+         "winner": false
+        },
+        "b": {
+         "name": "Carter Dietz",
+         "seed": 2,
+         "score": 63,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Semi Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Andrew Meglasson",
+         "seed": 1,
+         "score": 69,
+         "winner": true
+        },
+        "b": {
+         "name": "Landry Blakey",
+         "seed": 5,
+         "score": 45,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Laura Schoeneberg",
+         "seed": 3,
+         "score": 64,
+         "winner": false
+        },
+        "b": {
+         "name": "Carter Dietz",
+         "seed": 2,
+         "score": 70,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Andrew Meglasson",
+         "seed": 1,
+         "score": 59,
+         "winner": false
+        },
+        "b": {
+         "name": "Carter Dietz",
+         "seed": 2,
+         "score": 63,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Landry Blakey",
+         "seed": 5,
+         "score": 37,
+         "winner": false
+        },
+        "b": {
+         "name": "Laura Schoeneberg",
+         "seed": 3,
+         "score": 62,
+         "winner": true
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Recurve 17U Open",
+   "champion": "Vivian Wong",
+   "qualification": [
+    {
+     "rank": 1,
+     "name": "Vivian Wong",
+     "avg": "6.18",
+     "score": 371
+    },
+    {
+     "rank": 2,
+     "name": "Madelyn Yi",
+     "avg": "5.85",
+     "score": 351
+    },
+    {
+     "rank": 3,
+     "name": "Ellie Booth",
+     "avg": "5.63",
+     "score": 338
+    },
+    {
+     "rank": 4,
+     "name": "Jia Sanjana",
+     "avg": "5.58",
+     "score": 335
+    },
+    {
+     "rank": 5,
+     "name": "Madeleine Dodson",
+     "avg": "5.20",
+     "score": 312
+    },
+    {
+     "rank": 6,
+     "name": "Mika Takagi",
+     "avg": "5.18",
+     "score": 311
+    },
+    {
+     "rank": 7,
+     "name": "CJ Hood",
+     "avg": "5.15",
+     "score": 309
+    },
+    {
+     "rank": 8,
+     "name": "Elyse Chan",
+     "avg": "5.07",
+     "score": 304
+    },
+    {
+     "rank": 9,
+     "name": "Ashvath Sana",
+     "avg": "4.65",
+     "score": 279
+    },
+    {
+     "rank": 10,
+     "name": "Lily Schoeneberg",
+     "avg": "4.52",
+     "score": 271
+    }
+   ],
+   "bracket": {
+    "rounds": [
+     {
+      "name": "Quarter Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Vivian Wong",
+         "seed": 1,
+         "score": 87,
+         "winner": true
+        },
+        "b": {
+         "name": "Elyse Chan",
+         "seed": 8,
+         "score": 74,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Madeleine Dodson",
+         "seed": 5,
+         "score": 76,
+         "winner": false
+        },
+        "b": {
+         "name": "Jia Sanjana",
+         "seed": 4,
+         "score": 78,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "Ellie Booth",
+         "seed": 3,
+         "score": 81,
+         "winner": false
+        },
+        "b": {
+         "name": "Mika Takagi",
+         "seed": 6,
+         "score": 82,
+         "winner": true
+        }
+       },
+       {
+        "a": {
+         "name": "CJ Hood",
+         "seed": 7,
+         "score": 76,
+         "winner": false
+        },
+        "b": {
+         "name": "Madelyn Yi",
+         "seed": 2,
+         "score": 92,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Semi Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Vivian Wong",
+         "seed": 1,
+         "score": 91,
+         "winner": true
+        },
+        "b": {
+         "name": "Jia Sanjana",
+         "seed": 4,
+         "score": 82,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Mika Takagi",
+         "seed": 6,
+         "score": 80,
+         "winner": false
+        },
+        "b": {
+         "name": "Madelyn Yi",
+         "seed": 2,
+         "score": 86,
+         "winner": true
+        }
+       }
+      ]
+     },
+     {
+      "name": "Finals",
+      "matches": [
+       {
+        "a": {
+         "name": "Vivian Wong",
+         "seed": 1,
+         "score": 87,
+         "winner": true
+        },
+        "b": {
+         "name": "Madelyn Yi",
+         "seed": 2,
+         "score": 83,
+         "winner": false
+        }
+       },
+       {
+        "a": {
+         "name": "Jia Sanjana",
+         "seed": 4,
+         "score": 79,
+         "winner": true
+        },
+        "b": {
+         "name": "Mika Takagi",
+         "seed": 6,
+         "score": 78,
+         "winner": false
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
 }
