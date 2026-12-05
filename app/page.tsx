@@ -3,10 +3,25 @@ import type { AnnualEvent } from '@/data/events'
 import { listEvents } from '@/data/events'
 import { listNextGenEvents } from '@/data/nextgen'
 import { asset } from '@/lib/asset'
+import { LIVE_TOURNAMENT } from '@/lib/live-config'
 
 /** One results card. `href` differs per series so the two 2025 events never collide. */
 function EventCard({ event, href }: { event: AnnualEvent; href: string }) {
   if (event.comingSoon) {
+    // This event is shooting right now — surface the live state instead of
+    // "coming soon" and lead straight to the event page's live board.
+    if (LIVE_TOURNAMENT !== null && LIVE_TOURNAMENT.year === event.year) {
+      return (
+        <Link href={href} className="series-card series-card-live">
+          <h3 className="series-card-name">{event.name}</h3>
+          <span className="series-card-live-badge">
+            <span className="live-dot" aria-hidden="true" />
+            Live now
+          </span>
+          <span className="series-card-live-cta">View live scores →</span>
+        </Link>
+      )
+    }
     return (
       <Link href={href} className="series-card series-card-soon">
         <h3 className="series-card-name">{event.name}</h3>

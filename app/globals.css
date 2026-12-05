@@ -626,6 +626,39 @@ a.button:hover {
   color: var(--accent);
 }
 
+/* Event shooting right now */
+.series-card-live {
+  border-color: var(--red);
+  border-style: solid;
+}
+
+.series-card-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.4rem;
+  font-family: var(--font-condensed);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.series-card-live-cta {
+  display: block;
+  margin-top: 0.6rem;
+  font-family: var(--font-condensed);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+
+.series-card-live:hover .series-card-live-cta {
+  color: #fff;
+}
+
 .series-card-format {
   color: var(--text-muted);
   font-family: var(--font-condensed);
