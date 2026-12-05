@@ -3,7 +3,9 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getEvent } from '@/data/events'
 import { listEvents } from '@/data/events'
+import { LIVE_TOURNAMENT } from '@/lib/live-config'
 import { EventBoards } from './event-boards'
+import { LiveBoard } from '../../live/live-board'
 
 export const metadata: Metadata = {
   robots: { index: true, follow: true },
@@ -26,6 +28,25 @@ export default async function EventPage({ params }: EventPageProps) {
   if (event === null) notFound()
 
   if (event.comingSoon) {
+    // Event hasn't been finalized into static JSON yet — but if it's the one
+    // shooting now, show the live board here instead of "coming soon" so this
+    // page reflects scores in real time.
+    const live = LIVE_TOURNAMENT
+    if (live !== null && live.year === Number(year)) {
+      return (
+        <>
+          <Link href="/" className="back-link">
+            ← All results
+          </Link>
+          <span className="eyebrow">Live Scoring</span>
+          <h1 className="page-title">{event.name}</h1>
+          <p className="page-subtitle">
+            Scores update automatically as the event progresses
+          </p>
+          <LiveBoard tournament={live} />
+        </>
+      )
+    }
     return (
       <>
         <Link href="/" className="back-link">
