@@ -11,8 +11,10 @@ export interface LiveTournament {
   name: string
 }
 
-// No event live right now — the 2026 Next Gen (Aug 29, 2026) is over and its
-// final results are on the results page (src/data/nextgen/2026.json). To go
-// live for the next event, set this to { id, name } and push; set back to null
-// when it ends.
-export const LIVE_TOURNAMENT: LiveTournament | null = null
+// LIVE: the 2026 Texas Ringer is shooting now (Dec 4, 2026). The /live page
+// polls EOS and shows scores in real time. Set back to null when it ends, then
+// sync final results into src/data/events/2026.json.
+export const LIVE_TOURNAMENT: LiveTournament | null = {
+  id: 'bVptMG1EOFB4eWhPdnVmOXhTVm9DZz09',
+  name: '2026 Texas Ringer',
+}
